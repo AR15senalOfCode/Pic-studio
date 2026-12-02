@@ -273,7 +273,7 @@ body {
 /* Barras de progreso y volumen: un trazo de pincel grueso, del azul de los remolinos al amarillo de las estrellas, y
    el tirador es un toque de pintura */
 .playback-progressbar .progress-bar {
-  --progress-bar-height: 9px !important;
+  --progress-bar-height: 9px;
 }
 
 .x-progressBar-progressBarBg {
