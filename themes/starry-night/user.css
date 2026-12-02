@@ -349,6 +349,11 @@ body {
   background: rgba(var(--nv-swirl-rgb), 0.42);
 }
 
+/* Compatibilidad con Waveform Playback Bar */
+:root:has(#progress_bar_waveform_mask) .playback-bar .x-progressBar-progressBarBg::before {
+  display: none;
+}
+
 [data-testid="playback-position"],
 [data-testid="playback-duration"] {
   font-family: var(--nv-serif) !important;
